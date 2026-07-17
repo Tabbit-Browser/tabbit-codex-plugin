@@ -1,0 +1,27 @@
+{
+  "name": "tabbit",
+  "version": "0.1.0+codex.20260717023704",
+  "description": "Control the user's Tabbit Browser for @tabbit tasks that need existing Tabbit tabs, signed-in sessions, cookies, page state, or extensions.",
+  "author": {
+    "name": "Tabbit"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Tabbit",
+    "shortDescription": "Control Tabbit Browser",
+    "longDescription": "Control the user's Tabbit Browser through the official Codex Chrome Extension for tasks that need existing Tabbit tabs, signed-in sessions, cookies, page state, or extensions.",
+    "developerName": "Tabbit",
+    "category": "Productivity",
+    "brandColor": "#FB851D",
+    "composerIcon": "./assets/composer-icon.png",
+    "logo": "./assets/tabbit-logo.png",
+    "capabilities": [
+      "Interactive"
+    ],
+    "defaultPrompt": [
+      "Show my open Tabbit tabs.",
+      "Open @tabbit settings.",
+      "Check Tabbit setup."
+    ]
+  }
+}

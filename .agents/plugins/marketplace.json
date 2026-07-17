@@ -1,0 +1,20 @@
+{
+  "name": "tabbit-marketplace",
+  "interface": {
+    "displayName": "Tabbit Marketplace"
+  },
+  "plugins": [
+    {
+      "name": "tabbit",
+      "source": {
+        "source": "local",
+        "path": "./plugins/tabbit"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
